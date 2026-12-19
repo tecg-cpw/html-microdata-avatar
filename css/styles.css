@@ -1,0 +1,14 @@
+html{
+    background: white;
+}
+body{
+    max-width: 48rem;
+    margin: 1rem auto;
+    padding: .5rem 1rem;
+    box-shadow: 0 0 0.5rem 0.5rem rgba(0,0,0,.02);
+    font-family: Inter, "Helvetica Neue", Helvetica, sans-serif;
+    border: 1px solid rgba(230,230,230)
+}
+i{
+    font-style: normal;
+}

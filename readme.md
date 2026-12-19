@@ -29,4 +29,4 @@ Complétez le fichier HTML:
 
 ## Sources
 
-Getting started with schema.org using Microdata - <http://schema.org/docs/gs.html>
+Getting started with schema.org using Microdata - <https://schema.org/docs/gs.html>
